@@ -1,0 +1,8 @@
+
+.calcite-button {
+  
+  --calcite-color-foreground-2: #aaa;
+  --calcite-color-foreground-3: #eee;
+  
+  border: 1px solid #8a8a8a;
+}

@@ -1,0 +1,657 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800;900&display=swap");
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.css");
+@import url("https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css");
+
+:root {
+  --azul-barranquilla: #003366;
+  --verde-barranquilla: #359946;
+  --verde-hover: #238636;
+  --gris-bg: #f4f7f9;
+}
+
+.mi-alerta,
+.swal2-container {
+  z-index: 9999 !important;
+  /* Valor alto para que esté por encima de todo */
+}
+
+.accordion-component {
+  padding: 5px;
+  background-color: white;
+  margin: auto;
+  display: block;
+
+  .content {
+    margin: 5px;
+  }
+
+  .feature {
+    cursor: pointer;
+
+    .description-container {
+      transition: 0.2s ease-out;
+    }
+
+    .description {
+      font-size: 16px;
+      line-height: 1.5;
+      opacity: 0;
+      color: darkgray;
+      pointer-events: none;
+      margin: 20px 0;
+    }
+
+    &.active {
+      padding-left: 10px;
+      padding-right: 0;
+      border-left: 2px solid black;
+      margin: 20px 0 30px;
+
+      /* h4 {
+          color: black;
+        } */
+
+      .description {
+        opacity: 1;
+        pointer-events: all;
+      }
+    }
+  }
+}
+
+h4 {
+  font-size: "18px";
+  color: darkgray;
+  font-weight: bold;
+
+  &:hover {
+    color: dimgray;
+  }
+}
+
+/*Vertical Tabs*/
+:root {
+  --theme-yellow: #fee715ff;
+  --theme-black: #101820ff;
+  --theme-gray: #8892b0;
+}
+
+/* SECTION VERTICAL TABS */
+#experienceTab.nav-pills .nav-link.active {
+  color: var(--theme-yellow) !important;
+  background-color: transparent;
+  border-radius: 0px;
+  border-left: 3px solid var(--theme-yellow);
+}
+
+#experienceTab.nav-pills .nav-link {
+  border-radius: 0px;
+  border-left: 2px solid var(--theme-gray);
+}
+
+.date-range {
+  letter-spacing: 0.01em;
+  color: var(--theme-gray);
+}
+
+/* STUB  LINKS */
+a {
+  color: var(--theme-gray);
+  transition: 0.3s eas-in-out;
+}
+
+/* a:hover {
+  color: var(--theme-yellow);
+} */
+
+body {
+  background-color: #e0e3e8;
+  font-family: "Rubik", sans-serif;
+}
+
+a,
+a:hover,
+a:focus {
+  text-decoration: none;
+  transition: 0.5s;
+  outline: none;
+}
+
+/* ------------ */
+.text-primary {
+  color: #239b48 !important;
+}
+
+.card {
+  box-shadow: 0px 5px 10px rgba(90, 116, 148, 0.3);
+  background-color: #fff;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 300;
+  letter-spacing: 0.3px;
+  color: #475f7b;
+  overflow: hidden;
+}
+
+.rc-accordion-toggle {
+  display: flex;
+  align-items: flex-start;
+  cursor: pointer;
+  justify-content: space-between;
+  background-color: #ebedf0;
+  transition: 0.3s;
+}
+
+.rc-accordion-toggle.active {
+  background-color: #05914f;
+}
+
+.rc-accordion-toggle.active .rc-accordion-icon {
+  transform: rotate(180deg);
+  color: #fff;
+}
+
+.rc-accordion-card {
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.rc-accordion-card:last-child {
+  margin-bottom: 0;
+}
+
+.rc-accordion-title {
+  font-weight: 500;
+  font-size: 14px;
+  position: relative;
+  margin-bottom: 0;
+  color: #05914f;
+  transition: 0.3s;
+}
+
+.rc-accordion-toggle.active .rc-accordion-title {
+  color: #fff;
+}
+
+.rc-accordion-icon {
+  position: relative;
+  top: 2px;
+  color: #475f7b;
+  transition: 0.35s;
+  font-size: 12px;
+}
+
+.rc-accordion-body {
+  flex: 1 1 auto;
+  min-height: 1px;
+  padding: 5px;
+}
+
+.rc-accordion-body p {
+  margin-bottom: 0;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #727e8c;
+}
+
+.rc-collapse {
+  position: relative;
+  height: 0;
+  overflow: hidden;
+  transition: height 0.35s ease;
+}
+
+.rc-collapse.show {
+  height: auto;
+}
+
+.margin {
+  margin-right: -90px;
+}
+
+.at-floating-card {
+  z-index: 999999;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  background: #ffffff;
+  max-width: 440px;
+  border: 1px solid #eeeeee;
+  border-radius: 2px;
+  box-shadow: 0 4px 12px rgba(#000, 0.12);
+  margin: 0 0 0 20px;
+  padding: 30px 20px;
+  font-family: "Open Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  &__thumbnail {
+    width: 80px;
+    max-width: 80px;
+    min-width: 80px;
+    border: 1px solid #eeeeee;
+    border-radius: 100%;
+    margin: 0 20px 0 0;
+    padding: 4px;
+    box-sizing: border-box;
+    overflow: hidden;
+
+    img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      border-radius: 100%;
+    }
+  }
+
+  &__title {
+    margin: 0 0 6px;
+    padding: 0;
+    color: #444444;
+    font-size: 14px !important;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  &__sub-title {
+    margin: 0 0 6px;
+    padding: 0;
+    color: #999999;
+    font-size: 12px !important;
+    font-weight: 600;
+
+    a {
+      color: #cccccc;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+  }
+
+  &__description {
+    margin: 0 0 6px;
+    padding: 0;
+    color: #999999;
+    font-size: 12px;
+    line-height: 20px;
+  }
+
+  &__close {
+    position: absolute;
+    z-index: 999999;
+    bottom: 40px;
+    right: 30px;
+    height: 20px;
+    transform: translateY(-50%);
+    cursor: pointer;
+
+    &:before,
+    &:after {
+      content: "XX";
+      position: absolute;
+      bottom: 40px;
+      right: 30px;
+      display: block;
+      background: #000000;
+      width: 100%;
+      height: 30px;
+      border-radius: 2px;
+      transform-origin: center;
+    }
+
+    &:before {
+      transform: translate(-50%, -50%) rotate(-45deg);
+    }
+
+    &:after {
+      transform: translate(-50%, -50%) rotate(45deg);
+    }
+  }
+
+  &__footer {
+    color: #666666;
+    font-size: 12px;
+    font-weight: 600;
+
+    span {
+      margin: 0 4px;
+    }
+
+    a {
+      color: inherit;
+      font-size: 10px;
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  @media (max-width: 480px) {
+    flex-direction: column;
+    text-align: center;
+
+    &__thumbnail {
+      margin: 0 0 20px;
+    }
+  }
+}
+
+.ctHpde {
+  position: absolute;
+  bottom: 0px;
+  display: flex;
+  padding: 16px;
+  gap: 16px;
+  flex-direction: column;
+  -webkit-box-pack: end;
+  justify-content: flex-end;
+  right: 0px;
+  align-items: flex-end;
+}
+
+.cZrkID {
+  position: relative;
+  margin-top: 144px;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25), 0 10px 10px rgba(0, 0, 0, 0.22);
+  border-radius: 5px;
+}
+
+.initial-message-bubble {
+  cursor: pointer;
+  position: relative;
+  border: 1px solid #eaf0f6;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  width: 240px;
+  padding: 24px 16px 16px;
+}
+
+.initial-message-bubble .initial-message-avatar {
+  position: absolute;
+  left: 0;
+  right: 0;
+}
+
+.justify-centerfloat {
+  display: flex;
+  justify-content: center !important;
+}
+
+.chat-head {
+  position: relative;
+}
+
+.krFugw {
+  display: inline-flex;
+  -webkit-box-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  justify-content: center;
+  box-sizing: content-box;
+  font-size: initial;
+  overflow: hidden;
+  position: relative;
+  border-radius: 50%;
+  height: 48px;
+  width: 48px;
+}
+
+/* .dZcLz {
+    background-image: url('https://www.barranquilla.gov.co/wp-content/uploads/2022/03/world-wide-web.png');
+    background-position: center center;
+    background-size: cover;
+    height: 50%;
+    width: 50%;
+} */
+
+.btn_enlace {
+  width: 100%;
+  padding: 10px 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn_enlace a {
+  text-decoration: none;
+  color: var(--color5);
+  background: var(--color4);
+  transition: 0.3s;
+  padding: 10px 40px;
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+  font-family: roboto;
+}
+
+.btn_enlace a spam {
+  position: absolute;
+  top: 50%;
+  line-height: 0.5;
+  transform: translateY(-50%);
+  right: 13px;
+  border-radius: 50%;
+  transition: 0.3s;
+  animation: sombra 1s linear infinite;
+}
+
+.btn_enlace a:hover {
+  background: var(--color2);
+  color: var(--color5);
+  /*   background:linear-gradient(var(--color4),var(--color3)); */
+}
+
+menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.li-class {
+  padding: 0.5rem 0;
+  background-color: #05914f;
+  color: #fff;
+  border-radius: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+}
+
+.li-class:not(:last-child) {
+  margin-bottom: 0.5rem;
+}
+
+.li-class:hover {
+  background-color: #a3aaa7;
+}
+
+
+.action-button {
+  font-size: 16px;
+  background-color: transparent;
+  border: 1px solid #d3d3d3;
+  color: #6e6e6e;
+  height: 32px;
+  width: 32px;
+  text-align: center;
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0.3);
+}
+
+.action-button:hover,
+.action-button:focus {
+  background: #0079c1;
+  color: #e4e4e4;
+  cursor: pointer;
+}
+
+.active {
+  background: #0079c1;
+  color: #e4e4e4;
+}
+
+/* .esri-component, .esri-zoom,.esri-widget{
+  background-color: #00000000 !important;
+  border: 0px solid black !important;
+  border-radius: 50px !important;
+} */
+
+/* .esri-widget{
+  border-radius: 50px !important;
+} */
+
+.esri-zoom {
+  background-color: #00000000 !important;
+}
+
+.esri-zoom,
+.esri-widget--button {
+  /* background-color: #00000000 !important; */
+  border: 0px solid black !important;
+
+
+  border-radius: 50px !important;
+}
+
+.esri-expand__toggle,
+.esri-widget--button,
+.esri-expand {
+  background-color: #239b48 !important;
+  --calcite-color-foreground-1: #239b48;
+  --calcite-color-foreground-2: #175e2d;
+  --calcite-color-text-1: #ddd !important;
+  --calcite-color-text-3: #fff !important;
+  border-radius: 50px !important;
+}
+
+.esri-expand__popover-content {
+  background-color: #fff !important;
+  --calcite-color-foreground-1: #fff !important;
+  --calcite-color-foreground-2: #fff !important;
+  --calcite-color-foreground-3: #fff !important;
+  --calcite-color-background-1: #fff !important;
+  --calcite-color-text-3: #999 !important;
+  --calcite-color-text-2: #999 !important;
+  --calcite-color-text-1: #222 !important;
+}
+
+.esri-zoom .esri-widget--button {
+  background-color: #239b48 !important;
+  --calcite-color-text-3: #fff;
+  border-radius: 50px !important;
+}
+
+.user-block {
+  --calcite-color-foreground-1: #239b48;
+  --calcite-color-text-3: #fff;
+  --calcite-color-text-2: #fff;
+  border-radius: .5em !important;
+}
+
+/* calcite-action */
+/* esri-expand {
+  border-radius: 50px !important;
+  --calcite-color-foreground-3: #239b48;
+  --calcite-color-foreground-1: #239b48;
+  --calcite--text-color: #fff;
+  --calcite-color-text-3: #fff;
+
+  background-color: #239b48 !important;
+
+  color: #ffffff !important;
+} */
+
+.esri-expand__panel {
+  background-color: #FFF !important;
+  --calcite-color-foreground-1: #fff !important;
+  --calcite-color-foreground-2: #eee !important;
+  --calcite-color-foreground-3: #fff !important;
+  --calcite-color-background-1: #fff !important;
+  --calcite-color-text-1: #222 !important;
+  --calcite-color-text-2: #222 !important;
+  --calcite-color-text-3: #222 !important;
+}
+
+.temporalmente-oculto {
+  display: none !important;
+}
+
+
+TimelineItem {
+  min-height: fit-content;
+}
+
+/* ESTILOS PREMIUM DEL POPOVER */
+.driver-popover {
+  background: #ffffff !important;
+  border-radius: 20px !important;
+  padding: 24px !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
+  max-width: 360px !important;
+  border: none !important;
+}
+
+.driver-popover-title {
+  font-size: 22px !important;
+  color: var(--azul-barranquilla) !important;
+  font-weight: 800 !important;
+}
+
+.driver-popover-description {
+  font-size: 15px !important;
+  color: #4a5568 !important;
+  line-height: 1.6 !important;
+  margin-top: 10px !important;
+}
+
+/* BOTONES */
+.driver-popover-next-btn {
+  background: linear-gradient(135deg, var(--verde-barranquilla) 0%, var(--verde-hover) 100%) !important;
+  color: white !important;
+  border-radius: 8px !important;
+  padding: 8px 18px !important;
+  border: none !important;
+  font-weight: 600 !important;
+  text-shadow: none !important;
+}
+
+.driver-popover-prev-btn {
+  color: #718096 !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 8px !important;
+}
+
+.driver-popover-progress-text {
+  color: #cbd5e0 !important;
+}
+
+/* FOCO ESMERALDA */
+.driver-stage {
+  background: rgba(53, 153, 70, 0.1) !important;
+  outline: 3px solid var(--verde-barranquilla) !important;
+}
+
+/* DISEÑO DE BIENVENIDA INTERACTIVA */
+.welcome-card {
+  background: var(--gris-bg);
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 15px;
+  border: 2px solid #e2e8f0;
+}
+
+.welcome-card i {
+  font-size: 45px;
+  display: block;
+  margin-bottom: 10px;
+}
